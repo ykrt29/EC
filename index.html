@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECホームページ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="brand">
+          <span class="brand__logo">EC</span>
+          <span class="brand__name">Empower Commerce</span>
+        </div>
+        <nav class="site-nav" aria-label="主要ナビゲーション">
+          <a href="#services">サービス</a>
+          <a href="#about">私たちについて</a>
+          <a href="#news">ニュース</a>
+          <a href="#contact" class="button button--ghost">お問い合わせ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero__content">
+            <h1 class="hero__title">次世代のEC体験を、あなたのビジネスに</h1>
+            <p class="hero__text">
+              Empower Commerceは、戦略立案からサイト構築、運用改善までを一気通貫で支援するECコンサルティングパートナーです。
+            </p>
+            <div class="hero__actions">
+              <a href="#services" class="button">サービスを見る</a>
+              <a href="#contact" class="button button--ghost">資料請求</a>
+            </div>
+          </div>
+          <div class="hero__visual" role="presentation">
+            <img src="https://images.unsplash.com/photo-1523475472560-d2df97ec485c?auto=format&fit=crop&w=900&q=80" alt="ラップトップとグラフが映るデスク" />
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section__header">
+            <h2>サービス</h2>
+            <p>お客様の成長フェーズに合わせて、柔軟に伴走いたします。</p>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <h3>EC戦略設計</h3>
+              <p>
+                市場分析と顧客理解をもとに、成果につながるEC戦略を策定します。
+              </p>
+            </article>
+            <article class="card">
+              <h3>サイト構築・改善</h3>
+              <p>
+                UX/UI設計から制作、ABテストまで、ユーザーに寄り添ったサイトを実現します。
+              </p>
+            </article>
+            <article class="card">
+              <h3>マーケティング支援</h3>
+              <p>
+                データドリブンな広告運用やCRM施策で、売上拡大を加速させます。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--alt">
+        <div class="container">
+          <div class="about">
+            <div class="about__text">
+              <h2>私たちについて</h2>
+              <p>
+                EC業界での豊富な経験を持つ専門チームが、お客様の課題に寄り添いながら成果創出を支援します。戦略コンサルタント、デザイナー、エンジニアが密に連携し、スピーディーな改善を実現します。
+              </p>
+              <ul class="about__list">
+                <li>年間100件以上のECプロジェクト実績</li>
+                <li>データ分析に基づく改善サイクル</li>
+                <li>チーム伴走型サポートで内製化を支援</li>
+              </ul>
+            </div>
+            <div class="about__stats">
+              <div class="stat">
+                <span class="stat__value">98%</span>
+                <span class="stat__label">継続率</span>
+              </div>
+              <div class="stat">
+                <span class="stat__value">+35%</span>
+                <span class="stat__label">平均売上成長</span>
+              </div>
+              <div class="stat">
+                <span class="stat__value">50+</span>
+                <span class="stat__label">専門家ネットワーク</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="news" class="section">
+        <div class="container">
+          <div class="section__header">
+            <h2>最新ニュース</h2>
+            <p>イベントやセミナー情報、最新のホワイトペーパーをご紹介します。</p>
+          </div>
+          <div class="news-grid">
+            <article class="news-item">
+              <span class="news-item__date">2024.04.12</span>
+              <h3>AIを活用した商品レコメンドセミナー開催</h3>
+              <p>
+                最新のAIレコメンド活用事例を交えたオンラインセミナーを開催します。お申し込み受付中です。
+              </p>
+              <a href="#contact" class="news-item__link">詳細を見る</a>
+            </article>
+            <article class="news-item">
+              <span class="news-item__date">2024.03.28</span>
+              <h3>ホワイトペーパー「EC成長戦略2024」を公開</h3>
+              <p>
+                成長企業が実践するEC戦略をまとめたホワイトペーパーを無料配布中です。
+              </p>
+              <a href="#contact" class="news-item__link">ダウンロード</a>
+            </article>
+            <article class="news-item">
+              <span class="news-item__date">2024.03.05</span>
+              <h3>顧客ロイヤルティ向上支援プログラムをリリース</h3>
+              <p>
+                リピート率を高めるためのCRM施策をワンストップで提供する新プログラムを開始しました。
+              </p>
+              <a href="#contact" class="news-item__link">プログラムを見る</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--cta">
+        <div class="container">
+          <div class="cta">
+            <div class="cta__text">
+              <h2>まずはお気軽にご相談ください</h2>
+              <p>
+                無料相談や資料請求については、下記フォームよりお問い合わせください。
+              </p>
+            </div>
+            <form class="cta__form">
+              <label for="name">お名前</label>
+              <input type="text" id="name" name="name" placeholder="山田 太郎" required />
+
+              <label for="email">メールアドレス</label>
+              <input type="email" id="email" name="email" placeholder="example@company.jp" required />
+
+              <label for="message">ご相談内容</label>
+              <textarea id="message" name="message" rows="4" placeholder="ご相談内容をご記入ください"></textarea>
+
+              <button type="submit" class="button">送信する</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2024 Empower Commerce Inc. All rights reserved.</p>
+        <nav class="footer-nav" aria-label="フッターナビゲーション">
+          <a href="#privacy">プライバシーポリシー</a>
+          <a href="#terms">利用規約</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
